@@ -13,3 +13,13 @@ https://github.com/hzeller/rpi-rgb-led-matrix
 
 Schéma branchement matrie sur RPI :
 https://github.com/hzeller/rpi-rgb-led-matrix/blob/master/wiring.md
+
+## Partie récupération des messages
+
+Script à exécuter lors de la réception du message :
+
+`sudo python runtext.py --led-no-hardware-pluse=true --led-chain=2 --led-slowdown-gpio 2 -t="texte" -co="blue" `
+
+Emplacement du script :
+
+`/home/pi/rpi-rgb-led-matrix/bindings/python/samples`
